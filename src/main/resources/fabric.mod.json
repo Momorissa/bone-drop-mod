@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "bonedropper",
+  "version": "${version}",
+  "name": "BoneDropper",
+  "description": "Client-side hotkey to drop bone stacks from open containers.",
+  "authors": ["example"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.bonedropper.BoneDropperClient"
+    ],
+    "modmenu": [
+      "com.example.bonedropper.config.BoneDropperModMenu"
+    ]
+  },
+  "mixins": [
+    "bonedropper.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric": "*",
+    "minecraft": "1.21.x",
+    "java": ">=21"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
